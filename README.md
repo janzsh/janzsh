@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="stats/bento-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="stats/bento-light.svg">
-  <img alt="Estadísticas de GitHub de janzsh: 9 repos (3 públicos, 6 privados), lenguaje principal TypeScript (en 4 de 9 repos), 752 contribuciones en los últimos 12 meses, racha actual de 0 días y mejor racha de 7 días, 2 estrellas. Proyectos destacados: janzsh, portfolio, dotfiles." src="stats/bento-dark.svg" width="840">
+  <img alt="Estadísticas de GitHub de janzsh: 10 repos (4 públicos, 6 privados), lenguaje principal TypeScript (en 4 de 10 repos), 781 contribuciones en los últimos 12 meses, racha actual de 1 día y mejor racha de 7 días, 2 estrellas. Proyectos destacados: janzsh, portfolio, dotfiles." src="stats/bento-dark.svg" width="840">
 </picture>
 
 <p>
